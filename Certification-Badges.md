@@ -6,3 +6,4 @@
 
 ![](https://images.credly.com/size/110x110/images/fd092703-61db-4e9f-9c7c-2211d44ca87d/MOS_Word.png)
 [Microsoft Office Specialist: Word (Office 2016) Certification Badge](https://www.credly.com/badges/edc45ca8-9fde-40a3-b795-c05b0b0d229e/public_url)
+
