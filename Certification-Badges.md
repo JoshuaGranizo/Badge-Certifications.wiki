@@ -9,3 +9,6 @@ All of my Completed Certification Badges:
 ![](https://images.credly.com/size/110x110/images/fd092703-61db-4e9f-9c7c-2211d44ca87d/MOS_Word.png)
 [Microsoft Office Specialist: Word (Office 2016) Certification Badge](https://www.credly.com/badges/edc45ca8-9fde-40a3-b795-c05b0b0d229e/public_url)
 
+![](https://images.credly.com/size/110x110/images/8d67bbf4-128b-4141-b5f1-1bc61bbfbaa6/image.png)
+[AWS Educate Introduction to Cloud 101 Badge](https://www.credly.com/badges/fb2a7e32-4cce-42da-80b0-2b33e0e47931/public_url)
+
