@@ -1,3 +1,5 @@
+All of my Completed Certification Badges:
+
 ![](https://images.credly.com/size/110x110/images/6713c2e4-0562-4a4f-ad1b-27a0069491d8/ITS-Badges_Networking_1200px.png)
 [IT Specialist - Networking Certification Badge](https://www.credly.com/badges/7f2b75a7-2398-4a7e-ba79-a4174497feac/public_url)
 
